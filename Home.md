@@ -6,8 +6,11 @@ The application is currently hosted at https://geocreator.isakw.tech
 
 ## Development
 - [Installing the web server](https://github.com/Isak05/GeoCreator/wiki/Installation)
-- [Coding standards](https://github.com/Isak05/GeoCreator/wiki/Coding_standards)
+- [Coding standards](https://github.com/Isak05/GeoCreator/wiki/Coding-standards)
 - [Contributing](https://github.com/Isak05/GeoCreator/blob/main/CONTRIBUTING.md)
 
 ## Testing
 - [Test specification](https://github.com/Isak05/GeoCreator/wiki/Testing)
+
+## Intended Architecture
+- [Intended Architecture](https://github.com/Isak05/GeoCreator/wiki/Intended-Architecture)
